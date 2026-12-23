@@ -2,6 +2,8 @@
 
 Automate fief build queues, project sorting, and gold reserves for towns and castles.
 
+[Development backlog](docs/backlog.md) contains open questions for future releases.
+
 ## Build and test
 
 Clone this repository as **Bannerlord-Fief-Manager** directly inside
