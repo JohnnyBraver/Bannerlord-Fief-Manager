@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "FiefManager",
+  "version": "0.4.1",
+  "tag": "FiefManager-v0.4.1",
+  "commit": "f17fc9b330a3af3a7c41c8eace8dbc2dbbf9960d",
+  "environmentCommit": "5553e12882929f4ce20f0ed6b49f055545121730",
+  "dotnetSdk": "8.0.403",
+  "nativeVersion": "v1.5.7",
+  "configuration": "Release",
+  "dependencyMode": "Development",
+  "dependencies": [
+    {
+      "id": "SettlementAutomationCore",
+      "repository": "Bannerlord-Automation-Core",
+      "version": "v0.7.2",
+      "commit": "072aff96a346dc99f7b37a06d88835d4515c514d"
+    }
+  ],
+  "package": {
+    "name": "FiefManager-0.4.1.zip",
+    "sha256": "6464619102047889984415CF6E405B1C69F11533528D424BFE304DB8675FD8CF"
+  },
+  "metadataSha256": "E87E809F2BAF6E384C3656A0676418A87C9EB930B3F1AFCB531426563D9248A8"
+}
